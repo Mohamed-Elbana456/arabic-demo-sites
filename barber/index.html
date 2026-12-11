@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صالون الأسطى — حلاقة رجالي في المنصورة</title>
+<meta name="description" content="صالون الأسطى: حلاقة كلاسيك، لحية، وعناية بالشعر. حجز موعد أونلاين. المنصورة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400;600;700&family=Almarai:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0F1A2B; --navy2:#152238; --brass:#C9A227; --brass-soft:#E2C566;
+  --ivory:#F3EDE3; --muted:#9AA6B8; --rule:rgba(201,162,39,.28);
+  --kufi:"Reem Kufi",serif; --sans:"Almarai",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--navy);color:var(--ivory);font-family:var(--sans);font-size:16px;line-height:1.8}
+h1,h2,h3{font-family:var(--kufi);font-weight:700;margin:0;line-height:1.25}
+p{margin:0 0 1em}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.small{font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:var(--brass);margin:0 0 18px}
+hr{border:0;border-top:1px solid var(--rule);margin:0}
+/* header */
+header{border-bottom:1px solid var(--rule);position:sticky;top:0;background:rgba(15,26,43,.96);z-index:30;backdrop-filter:blur(6px)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:72px}
+.brand{text-align:center;line-height:1}
+.brand b{font-family:var(--kufi);font-size:1.35rem;letter-spacing:.06em;display:block}
+.brand span{font-size:.6rem;letter-spacing:.42em;color:var(--brass);display:block;margin-top:5px}
+.nav nav{display:none;gap:26px;font-size:.9rem;color:#C7CFDB}
+.nav nav a:hover{color:var(--brass)}
+.book-btn{border:1px solid var(--brass);color:var(--brass);font-size:.8rem;letter-spacing:.08em;padding:10px 16px}
+.book-btn:hover{background:var(--brass);color:var(--navy)}
+@media(min-width:860px){.nav nav{display:flex}}
+/* hero */
+.hero{padding:52px 0 44px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle at 18% 20%,rgba(201,162,39,.13),transparent 45%);pointer-events:none}
+.hero-in{position:relative;display:grid;gap:36px}
+.hero h1{font-size:clamp(2.3rem,8.5vw,4rem);letter-spacing:.01em}
+.hero h1 span{color:var(--brass);display:block}
+.hero .lead{color:#C7CFDB;max-width:38ch;font-size:1rem;margin-top:18px}
+.meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:26px;font-size:.8rem;color:var(--muted);letter-spacing:.04em}
+.meta div{border-inline-start:1px solid var(--rule);padding-inline-start:14px}
+.meta b{display:block;color:var(--ivory);font-family:var(--kufi);font-size:1rem;letter-spacing:0}
+.frame{border:1px solid var(--rule);padding:10px;position:relative}
+.frame:before,.frame:after{content:"";position:absolute;width:22px;height:22px;border:1px solid var(--brass)}
+.frame:before{top:-1px;right:-1px;border-left:0;border-bottom:0}
+.frame:after{bottom:-1px;left:-1px;border-right:0;border-top:0}
+.frame-in{background:linear-gradient(160deg,#1A2740,#111B2C);aspect-ratio:4/4.6;display:grid;place-items:center;position:relative;overflow:hidden}
+.frame-in svg{width:66%}
+@media(min-width:860px){.hero{padding:74px 0 60px}.hero-in{grid-template-columns:1.05fr .95fr;align-items:center;gap:56px}.frame-in{aspect-ratio:1/1.08}}
+/* services */
+section{padding:64px 0}
+.sec-title{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:30px;flex-wrap:wrap}
+.sec-title h2{font-size:clamp(1.7rem,5.4vw,2.6rem)}
+.sec-title p{margin:0;color:var(--muted);font-size:.85rem;max-width:34ch}
+.price-cols{display:grid;gap:6px 46px}
+@media(min-width:780px){.price-cols{grid-template-columns:1fr 1fr}}
+.p-row{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:15px 0;border-bottom:1px solid rgba(243,237,227,.09)}
+.p-row .t{font-family:var(--kufi);font-size:1.05rem}
+.p-row .t small{display:block;font-family:var(--sans);font-size:.76rem;color:var(--muted);letter-spacing:0}
+.p-row .d{color:var(--brass);font-family:var(--kufi);white-space:nowrap}
+/* steps */
+.steps{background:var(--navy2);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.step-grid{display:grid;gap:24px}
+@media(min-width:760px){.step-grid{grid-template-columns:repeat(3,1fr);gap:34px}}
+.step .n{font-family:var(--kufi);color:var(--brass);font-size:.85rem;letter-spacing:.2em}
+.step h3{font-size:1.2rem;margin:8px 0 6px}
+.step p{color:#B9C3D2;font-size:.88rem;margin:0}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:720px){.gal{grid-template-columns:repeat(4,1fr)}}
+.shot{border:1px solid var(--rule);aspect-ratio:1/1.15;display:grid;place-items:end center;padding:12px;background:linear-gradient(170deg,#1B2841,#121C2E);position:relative;overflow:hidden}
+.shot svg{width:70%;opacity:.8;position:absolute;top:14%}
+.shot span{font-size:.72rem;letter-spacing:.12em;color:var(--brass-soft);position:relative}
+/* booking */
+.book{background:linear-gradient(180deg,var(--navy),#0B1420)}
+.book-grid{display:grid;gap:36px}
+form{display:grid;gap:14px}
+.row2{display:grid;gap:14px}
+@media(min-width:520px){.row2{grid-template-columns:1fr 1fr}}
+label{display:block;font-size:.74rem;letter-spacing:.1em;color:var(--muted);margin-bottom:6px}
+input,select,textarea{width:100%;background:transparent;border:0;border-bottom:1px solid var(--rule);color:var(--ivory);font-family:var(--sans);font-size:.95rem;padding:10px 2px}
+input:focus,select:focus,textarea:focus{outline:0;border-bottom-color:var(--brass)}
+select option{background:var(--navy2);color:var(--ivory)}
+button{background:var(--brass);color:#111B2C;border:0;padding:15px;font-family:var(--kufi);font-size:1rem;letter-spacing:.06em;cursor:pointer;margin-top:8px}
+button:hover{background:var(--brass-soft)}
+.ok{display:none;border:1px solid var(--brass);color:var(--brass-soft);padding:12px;font-size:.85rem;margin-top:10px}
+.ok.show{display:block}
+.hours{list-style:none;padding:0;margin:0;font-size:.9rem}
+.hours li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(243,237,227,.09);color:#C7CFDB}
+.hours b{color:var(--ivory);font-weight:400}
+.quote{font-family:var(--kufi);font-size:1.3rem;line-height:1.6;color:var(--brass-soft);border-top:1px solid var(--rule);padding-top:20px;margin-top:26px}
+@media(min-width:860px){.book-grid{grid-template-columns:1.05fr .95fr;gap:56px}}
+footer{border-top:1px solid var(--rule);padding:30px 0;font-size:.78rem;color:var(--muted)}
+.foot{display:flex;flex-direction:column;gap:10px;letter-spacing:.04em}
+@media(min-width:700px){.foot{flex-direction:row;justify-content:space-between;align-items:center}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <nav><a href="#services">الخدمات</a><a href="#how">طريقة الشغل</a><a href="#work">أعمالنا</a></nav>
+    <div class="brand"><b>الأسطى</b><span>BARBERSHOP · 1994</span></div>
+    <a class="book-btn" href="#book">احجز ميعاد</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <p class="small">المنصورة · شارع الثورة</p>
+        <h1>حلاقة بالمقص<span>والماكينة القديمة.</span></h1>
+        <p class="lead">من ١٩٩٤ وإحنا بنحلق بنفس الطريقة: نسمع الأول، نقصّ على مهل، وننهي بالموس الساخن. الحجز بموعد، ومفيش انتظار على الكرسي.</p>
+        <div class="meta">
+          <div><b>٣ كراسي</b>حجز بموعد فقط</div>
+          <div><b>٤ حلاقين</b>خبرة من ٨ لـ ٢٠ سنة</div>
+          <div><b>٤٥ د</b>متوسط الجلسة</div>
+        </div>
+      </div>
+      <div class="frame"><div class="frame-in" aria-hidden="true">
+        <svg viewBox="0 0 200 200" fill="none">
+          <circle cx="100" cy="100" r="62" stroke="#C9A227" stroke-width="1.5" opacity=".6"/>
+          <circle cx="100" cy="100" r="46" stroke="#C9A227" stroke-width="1" opacity=".35"/>
+          <path d="M64 138c0-24 16-38 36-38s36 14 36 38" fill="#C9A227" opacity=".18"/>
+          <circle cx="100" cy="78" r="20" fill="#C9A227" opacity=".28"/>
+          <path d="M56 92l22 8M56 108l22-8" stroke="#F3EDE3" stroke-width="4" stroke-linecap="round" opacity=".85"/>
+          <path d="M144 92l-22 8M144 108l-22-8" stroke="#F3EDE3" stroke-width="4" stroke-linecap="round" opacity=".85"/>
+          <circle cx="56" cy="92" r="6" stroke="#F3EDE3" stroke-width="2"/>
+          <circle cx="56" cy="108" r="6" stroke="#F3EDE3" stroke-width="2"/>
+          <circle cx="144" cy="92" r="6" stroke="#F3EDE3" stroke-width="2"/>
+          <circle cx="144" cy="108" r="6" stroke="#F3EDE3" stroke-width="2"/>
+        </svg>
+      </div></div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-title">
+        <h2>قائمة الخدمات</h2>
+        <p>كل الأسعار بالجنيه، والدفع كاش أو محفظة. الطالب عليه خصم ١٥٪ يوم التلات.</p>
+      </div>
+      <div class="price-cols">
+        <div class="p-row"><div class="t">حلاقة كلاسيك<small>مقص + ماكينة + تشطيب بالموس</small></div><span class="d">١٢٠ ج</span></div>
+        <div class="p-row"><div class="t">حلاقة درجات<small>فيد وتدريج على الرقم اللي تحبه</small></div><span class="d">١٤٠ ج</span></div>
+        <div class="p-row"><div class="t">تحديد لحية<small>موس سخن + كمادات</small></div><span class="d">٩٠ ج</span></div>
+        <div class="p-row"><div class="t">حلاقة + لحية<small>الجلسة الكاملة ٤٥ دقيقة</small></div><span class="d">١٩٠ ج</span></div>
+        <div class="p-row"><div class="t">حلاقة أطفال<small>لحد ١٠ سنين، بدون ماكينة صوت عالي</small></div><span class="d">٨٠ ج</span></div>
+        <div class="p-row"><div class="t">تنظيف بشرة<small>ماسك + تبخير + مرطب</small></div><span class="d">١٥٠ ج</span></div>
+        <div class="p-row"><div class="t">صبغة شعر<small>لون أسود طبيعي أو بني</small></div><span class="d">٢٢٠ ج</span></div>
+        <div class="p-row"><div class="t">عريس<small>حلاقة + لحية + تنظيف في يوم الفرح</small></div><span class="d">٤٠٠ ج</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps" id="how">
+    <div class="wrap">
+      <div class="sec-title"><h2>إزاي الجلسة بتمشي</h2><p>نفس الترتيب مع كل زبون، من أول يوم.</p></div>
+      <div class="step-grid">
+        <div class="step"><div class="n">٠١</div><h3>نتكلم</h3><p>بنسألك عن الشغل والمناسبة، وبنشوف شكل الشعر واتجاه النمو قبل أي قص.</p></div>
+        <div class="step"><div class="n">٠٢</div><h3>نقصّ</h3><p>بنبدأ بمقص على الشعر الجاف، وبعدين الماكينة على الرقم المناسب. بنوقف كل شوية نتأكد معاك.</p></div>
+        <div class="step"><div class="n">٠٣</div><h3>نشطّب</h3><p>موس سخن على الرقبة والودان، كمادة باردة، و زيت خفيف في الآخر.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-title"><h2>من الكرسي</h2><p>أربع قصات من آخر أسبوع. الصور بإذن أصحابها.</p></div>
+      <div class="gal">
+        <div class="shot"><svg viewBox="0 0 100 100"><circle cx="50" cy="40" r="17" fill="#C9A227" opacity=".4"/><path d="M24 92c0-15 12-24 26-24s26 9 26 24" fill="#C9A227" opacity=".22"/></svg><span>كلاسيك</span></div>
+        <div class="shot"><svg viewBox="0 0 100 100"><rect x="30" y="20" width="40" height="26" rx="12" fill="#C9A227" opacity=".38"/><path d="M24 92c0-15 12-24 26-24s26 9 26 24" fill="#C9A227" opacity=".22"/></svg><span>درجات</span></div>
+        <div class="shot"><svg viewBox="0 0 100 100"><circle cx="50" cy="42" r="16" fill="#C9A227" opacity=".4"/><path d="M34 58h32l-4 12H38z" fill="#C9A227" opacity=".3"/><path d="M24 92c0-15 12-24 26-24s26 9 26 24" fill="#C9A227" opacity=".22"/></svg><span>لحية كاملة</span></div>
+        <div class="shot"><svg viewBox="0 0 100 100"><path d="M30 34c0-10 9-16 20-16s20 6 20 16" stroke="#C9A227" stroke-width="3" opacity=".55" fill="none"/><circle cx="50" cy="46" r="14" fill="#C9A227" opacity=".4"/><path d="M24 92c0-15 12-24 26-24s26 9 26 24" fill="#C9A227" opacity=".22"/></svg><span>أطفال</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="book" id="book">
+    <div class="wrap book-grid">
+      <div>
+        <p class="small">الحجز</p>
+        <h2 style="font-size:clamp(1.8rem,5.4vw,2.7rem)">احجز كرسيك.</h2>
+        <p style="color:#B9C3D2;max-width:36ch">المواعيد كل ٤٥ دقيقة، من ١١ الصبح لـ ١٠ بالليل. الحجز بيتأكد برسالة واتساب، ولو اتأخرت ١٠ دقايق بنسيبه للي بعده.</p>
+        <form id="bf" novalidate>
+          <div class="row2">
+            <div><label for="nm">الاسم</label><input id="nm" type="text" placeholder="اسمك" required></div>
+            <div><label for="ph">الموبايل</label><input id="ph" type="tel" placeholder="01xxxxxxxxx" required></div>
+          </div>
+          <div class="row2">
+            <div><label for="dt">اليوم</label><input id="dt" type="date" required></div>
+            <div><label for="tm">الميعاد</label><select id="tm"><option>١١:٠٠ ص</option><option>١٢:٣٠ م</option><option>٢:٠٠ م</option><option>٤:٠٠ م</option><option>٦:٠٠ م</option><option>٧:٣٠ م</option><option>٩:٠٠ م</option></select></div>
+          </div>
+          <div><label for="sv">الخدمة</label><select id="sv"><option>حلاقة كلاسيك</option><option>حلاقة درجات</option><option>تحديد لحية</option><option>حلاقة + لحية</option><option>تنظيف بشرة</option><option>عريس</option></select></div>
+          <div><label for="hl">الحلاق المفضل</label><select id="hl"><option>أي حلاق متاح</option><option>أسطى محمود</option><option>أسطى سيد</option><option>أسطى رمضان</option></select></div>
+          <button type="submit">أكد الحجز</button>
+          <div class="ok" id="ok"></div>
+        </form>
+      </div>
+      <div>
+        <p class="small">المواعيد</p>
+        <ul class="hours">
+          <li><span>السبت — الخميس</span><b>١١ ص — ١٠ م</b></li>
+          <li><span>الجمعة</span><b>٢ م — ١٠ م</b></li>
+          <li><span>آخر حجز</span><b>٩:٠٠ م</b></li>
+        </ul>
+        <p class="quote">«الشعر بيرجع تاني. الاسم اللي بيسيبوه على الكرسي هو اللي بيفضل.»</p>
+        <p style="color:var(--muted);font-size:.82rem;margin-top:14px">شارع الثورة، أمام مسجد النصر، المنصورة — الدور الأرضي.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap foot"><span>© ٢٠٢٦ صالون الأسطى — المنصورة</span><span>صفحة عرض تصميم · الأسعار للتوضيح</span></div></footer>
+
+<script>
+document.getElementById('bf').addEventListener('submit',function(e){
+  e.preventDefault();
+  var ok=document.getElementById('ok');ok.classList.add('show');
+  ok.textContent='تم حجز الكرسي. هنبعتلك رسالة واتساب للتأكيد قبل الميعاد بيوم.';
+});
+</script>
+</body>
+</html>
