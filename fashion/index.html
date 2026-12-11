@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رَف — ملابس نسائية بسيطة</title>
+<meta name="description" content="رَف: قطع أساسية وخروجات محدودة العدد. مقاسات من S لـ XL، وشحن لكل مصر.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#FAF7F2; --ink:#141414; --blush:#E3A79F; --sand:#EDE4D8; --grey:#6E6862;
+  --serif:"Amiri",Georgia,serif; --sans:"Tajawal",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.8}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;line-height:1.15}
+p{margin:0 0 1em;color:#4A453F}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+/* announcement */
+.ann{background:var(--ink);color:var(--paper);font-size:.72rem;letter-spacing:.18em;text-align:center;padding:9px 12px}
+/* nav */
+header{position:sticky;top:0;background:rgba(250,247,242,.96);z-index:30;border-bottom:1px solid rgba(20,20,20,.09);backdrop-filter:blur(8px)}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:66px;gap:10px}
+.nav .side{display:none;gap:22px;font-size:.84rem;letter-spacing:.06em}
+.nav .side.right{justify-content:flex-end}
+.nav a:hover{opacity:.6}
+.logo{font-family:var(--serif);font-size:1.7rem;letter-spacing:.14em;text-align:center}
+.logo span{display:block;font-family:var(--sans);font-size:.55rem;letter-spacing:.34em;color:var(--grey);margin-top:2px}
+@media(min-width:860px){.nav .side{display:flex}}
+/* hero */
+.hero{position:relative;padding:0}
+.hero-band{display:grid;gap:0}
+.hero-copy{padding:46px 20px 40px;max-width:560px;margin:0 auto;text-align:center}
+.hero h1{font-size:clamp(2.4rem,9vw,4.4rem);line-height:1.05;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--blush)}
+.hero p{font-size:.98rem;margin-top:16px;color:#4A453F}
+.hero-cta{display:inline-block;margin-top:22px;border-bottom:1px solid var(--ink);padding-bottom:3px;font-size:.85rem;letter-spacing:.1em}
+.hero-img{position:relative;aspect-ratio:16/13;background:linear-gradient(160deg,#EFE5D9,#E0D2C1);display:grid;place-items:center;overflow:hidden}
+.hero-img svg{width:60%}
+.hero-img .cap{position:absolute;bottom:12px;inset-inline-end:14px;font-size:.66rem;letter-spacing:.16em;color:#5C5348}
+@media(min-width:900px){.hero-band{grid-template-columns:1fr 1fr;align-items:center}.hero-copy{padding:70px 40px}.hero-img{aspect-ratio:1/1.06}}
+/* ticker */
+.ticker{border-top:1px solid rgba(20,20,20,.1);border-bottom:1px solid rgba(20,20,20,.1);overflow:hidden;background:var(--sand)}
+.ticker div{display:flex;gap:44px;padding:12px 0;white-space:nowrap;font-size:.7rem;letter-spacing:.22em;color:#5C5348;animation:slide 26s linear infinite}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* sections */
+section{padding:64px 0}
+.sec-top{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-bottom:28px;flex-wrap:wrap}
+.sec-top h2{font-size:clamp(1.7rem,5vw,2.5rem)}
+.sec-top span{font-size:.74rem;letter-spacing:.18em;color:var(--grey)}
+/* products */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 12px}
+@media(min-width:860px){.grid{grid-template-columns:repeat(4,1fr);gap:22px 18px}}
+.prod{cursor:pointer}
+.prod .ph{aspect-ratio:3/4;background:linear-gradient(170deg,#EFE5D9,#DED0BF);display:grid;place-items:center;position:relative;overflow:hidden}
+.prod:nth-child(2n) .ph{background:linear-gradient(170deg,#E9DDD1,#D8C8B4)}
+.prod:nth-child(3n) .ph{background:linear-gradient(170deg,#F1E8DC,#E3D6C5)}
+.prod .ph svg{width:64%;opacity:.85}
+.tag-new{position:absolute;top:10px;inset-inline-start:10px;background:var(--ink);color:var(--paper);font-size:.6rem;letter-spacing:.16em;padding:4px 8px}
+.prod h3{font-family:var(--sans);font-size:.92rem;font-weight:500;margin:10px 0 2px}
+.prod .price{font-size:.86rem;color:var(--grey)}
+.prod .sizes{font-size:.72rem;color:#8A8279;letter-spacing:.1em;margin-top:2px}
+/* editorial */
+.ed{background:var(--ink);color:var(--paper)}
+.ed h2{color:var(--paper);font-size:clamp(1.9rem,6vw,3.2rem);line-height:1.1}
+.ed p{color:#CFC7BC}
+.ed-grid{display:grid;gap:32px}
+@media(min-width:880px){.ed-grid{grid-template-columns:1fr 1fr;gap:60px;align-items:center}}
+.ed-quote{font-family:var(--serif);font-style:italic;font-size:1.5rem;line-height:1.6;color:#EFE7DC;border-inline-start:1px solid var(--blush);padding-inline-start:18px}
+/* fabric */
+.fab{display:grid;gap:14px}
+@media(min-width:760px){.fab{grid-template-columns:repeat(3,1fr)}}
+.fcard{border-top:1px solid rgba(20,20,20,.16);padding-top:16px}
+.fcard b{display:block;font-family:var(--serif);font-size:1.15rem;font-weight:400;margin-bottom:4px}
+.fcard p{font-size:.86rem;margin:0;color:#4A453F}
+/* newsletter */
+.news{background:var(--sand);text-align:center}
+.news h2{font-size:clamp(1.7rem,5.4vw,2.6rem)}
+.news form{display:flex;gap:0;max-width:420px;margin:22px auto 0;border-bottom:1px solid var(--ink)}
+.news input{flex:1;background:transparent;border:0;padding:12px 4px;font-family:var(--sans);font-size:.95rem}
+.news input:focus{outline:0}
+.news button{background:transparent;border:0;font-family:var(--sans);font-size:.78rem;letter-spacing:.16em;cursor:pointer;padding:12px 6px}
+.ok{display:none;font-size:.85rem;color:#2F5E3C;margin-top:12px}
+.ok.show{display:block}
+/* stores */
+.store{display:grid;gap:16px}
+@media(min-width:700px){.store{grid-template-columns:1fr 1fr}}
+.st{border:1px solid rgba(20,20,20,.14);padding:22px}
+.st h3{font-family:var(--sans);font-size:.95rem;font-weight:700;letter-spacing:.04em;margin-bottom:6px}
+.st p{font-size:.85rem;margin:0;color:#4A453F}
+footer{background:var(--ink);color:#B9B1A6;padding:38px 0 30px;font-size:.8rem}
+.fgrid{display:grid;gap:24px}
+@media(min-width:760px){.fgrid{grid-template-columns:2fr 1fr 1fr 1fr}}
+footer h4{color:var(--paper);font-family:var(--sans);font-size:.72rem;letter-spacing:.2em;margin:0 0 10px;font-weight:500}
+footer a{display:block;padding:3px 0}
+footer a:hover{color:var(--paper)}
+.fnote{margin-top:26px;padding-top:18px;border-top:1px solid rgba(250,247,242,.16);font-size:.72rem;letter-spacing:.04em}
+</style>
+</head>
+<body>
+<div class="ann">شحن مجاني للطلبات فوق ١٥٠٠ ج · استرجاع خلال ١٤ يوم</div>
+<header>
+  <div class="wrap nav">
+    <nav class="side"><a href="#shop">القطع</a><a href="#story">الحكاية</a><a href="#fabric">الخامات</a></nav>
+    <a class="logo" href="#top">رَف<span>RAFF · CAIRO</span></a>
+    <nav class="side right"><a href="#stores">الفروع</a><a href="#news">النشرة</a><a href="#shop">السلة (٠)</a></nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding:0">
+    <div class="hero-band">
+      <div class="hero-copy">
+        <h1>قطع قليلة،<br><em>تلبس كل يوم.</em></h1>
+        <p>بنعمل مجموعتين في السنة، كل واحدة ١٢ قطعة بس. قماش مصري، قصّات واسعة، ومقاسات حقيقية من S لـ XL.</p>
+        <a class="hero-cta" href="#shop">شوف مجموعة الشتاء</a>
+      </div>
+      <div class="hero-img" aria-hidden="true">
+        <svg viewBox="0 0 200 220" fill="none">
+          <path d="M70 40h60l18 24-14 12v104H66V76L52 64z" fill="#C9B49C" opacity=".85"/>
+          <path d="M70 40c0 14 13 22 30 22s30-8 30-22" stroke="#8B7355" stroke-width="3" fill="none"/>
+          <path d="M66 76h68" stroke="#8B7355" stroke-width="2" opacity=".5"/>
+          <circle cx="100" cy="150" r="7" fill="#E3A79F"/>
+        </svg>
+        <span class="cap">مجموعة الشتاء ٢٦</span>
+      </div>
+    </div>
+    <div class="ticker"><div><span>قماش مصري</span><span>·</span><span>قصّات واسعة</span><span>·</span><span>مقاسات من S لـ XL</span><span>·</span><span>إنتاج محدود</span><span>·</span><span>قماش مصري</span><span>·</span><span>قصّات واسعة</span><span>·</span><span>مقاسات من S لـ XL</span><span>·</span><span>إنتاج محدود</span><span>·</span></div></div>
+  </section>
+
+  <section id="shop">
+    <div class="wrap">
+      <div class="sec-top"><h2>المجموعة</h2><span>١٢ قطعة · شتاء ٢٦</span></div>
+      <div class="grid">
+        <article class="prod"><div class="ph"><span class="tag-new">جديد</span><svg viewBox="0 0 100 130" fill="none"><path d="M30 20h40l10 16-8 8v66H28V44l-8-8z" fill="#C9B49C"/><path d="M28 44h44" stroke="#8B7355" stroke-width="2"/></svg></div><h3>قميص كتان واسع</h3><div class="price">٨٩٠ ج</div><div class="sizes">S · M · L · XL</div></article>
+        <article class="prod"><div class="ph"><svg viewBox="0 0 100 130" fill="none"><path d="M34 18h32v96H34z" fill="#B9A48C"/><path d="M34 60h32" stroke="#8B7355" stroke-width="2"/></svg></div><h3>فستان مستقيم</h3><div class="price">١٬٢٥٠ ج</div><div class="sizes">S · M · L</div></article>
+        <article class="prod"><div class="ph"><span class="tag-new">جديد</span><svg viewBox="0 0 100 130" fill="none"><path d="M26 26h14l10 10 10-10h14v22H26z" fill="#C9B49C"/><path d="M30 48h40v56H30z" fill="#D4C0A8"/></svg></div><h3>بلوزة بأكمام قصيرة</h3><div class="price">٦٥٠ ج</div><div class="sizes">S · M · L · XL</div></article>
+        <article class="prod"><div class="ph"><svg viewBox="0 0 100 130" fill="none"><path d="M28 30h44v70H28z" fill="#B09A82"/><path d="M28 30l22 18 22-18" stroke="#8B7355" stroke-width="2" fill="none"/></svg></div><h3>جاكيت خفيف</h3><div class="price">١٬٤٥٠ ج</div><div class="sizes">M · L · XL</div></article>
+        <article class="prod"><div class="ph"><svg viewBox="0 0 100 130" fill="none"><path d="M30 40h40l6 60H24z" fill="#CBB69E"/><path d="M50 40v60" stroke="#8B7355" stroke-width="2" opacity=".5"/></svg></div><h3>جيبة واسعة</h3><div class="price">٧٩٠ ج</div><div class="sizes">S · M · L</div></article>
+        <article class="prod"><div class="ph"><svg viewBox="0 0 100 130" fill="none"><path d="M32 22h36l8 14-6 6v68H30V42l-6-6z" fill="#C3AC93"/></svg></div><h3>قميص قطني</h3><div class="price">٧٤٠ ج</div><div class="sizes">S · M · L · XL</div></article>
+        <article class="prod"><div class="ph"><svg viewBox="0 0 100 130" fill="none"><path d="M34 30h32v50H34z" fill="#CDB79F"/><path d="M34 30l16 12 16-12" stroke="#8B7355" stroke-width="2" fill="none"/></svg></div><h3>توب حرير</h3><div class="price">٥٩٠ ج</div><div class="sizes">S · M · L</div></article>
+        <article class="prod"><div class="ph"><svg viewBox="0 0 100 130" fill="none"><path d="M28 26h44v74H28z" fill="#B7A186"/><path d="M38 26v74M62 26v74" stroke="#8B7355" stroke-width="2" opacity=".4"/></svg></div><h3>فستان بقبة</h3><div class="price">١٬٣٩٠ ج</div><div class="sizes">S · M · L · XL</div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed" id="story">
+    <div class="wrap ed-grid">
+      <div>
+        <h2>بنعمل حاجة واحدة، ونعملها صح.</h2>
+        <p style="margin-top:18px">رَف بدأت في ٢٠٢١ بورشة صغيرة في القاهرة القديمة، و٦ ماكينات خياطة. الفكرة كانت بسيطة: قطع أساسية تتلبس سنتين مش موسمين، بقماش يتحمل الغسيل، وقصّة ما تخرجش من الموضة بعد شهر.</p>
+        <p>كل مجموعة بتتصمم وتتنفذ في نفس الورشة. بنشتري القماش من مصانع في المحلة والفيوم، وبنعمل عينات تلات مرات قبل ما نبدأ الإنتاج.</p>
+      </div>
+      <div>
+        <p class="ed-quote">«لو القطعة محتاجة مكواة كل مرة تلبسها، يبقى القماش مش مناسب.»</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="fabric">
+    <div class="wrap">
+      <div class="sec-top"><h2>الخامات</h2><span>ثلاث خامات أساسية</span></div>
+      <div class="fab">
+        <div class="fcard"><b>كتان مصري</b><p>وزن متوسط، بيتنفس في الصيف، وبيطري شكله أحسن مع الغسيل. من مصنع في المحلة.</p></div>
+        <div class="fcard"><b>قطن مُمشّط</b><p>١٠٠٪ قطن، بيتقلّص ٣٪ بعد أول غسلة — بنحسبها في المقاس من الأول.</p></div>
+        <div class="fcard"><b>صوف مخلوط</b><p>٧٠٪ صوف و٣٠٪ أكريليك، دافي من غير ما يكون تقيل على الكتف.</p></div>
+      </div>
+      <div style="margin-top:34px;display:grid;gap:14px;max-width:60ch">
+        <p style="font-size:.9rem;margin:0">المقاسات مبنية على قياسات حقيقية لـ ٢٤ شخص مختلف. لو بين مقاسين، اختار الأكبر — القصّات واسعة أصلًا.</p>
+        <p style="font-size:.9rem;margin:0">جدول المقاسات الكامل موجود في صفحة كل قطعة، ومعه طول القطعة بالسنتيمتر.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="news" id="news">
+    <div class="wrap">
+      <h2>نبلغك أول ما المجموعة تنزل؟</h2>
+      <p style="max-width:44ch;margin:10px auto 0">رسالة واحدة كل شهرين، فيها موعد النزول والقطع الجديدة. مفيش رسايل تانية.</p>
+      <form id="nf">
+        <input type="email" placeholder="بريدك الإلكتروني" aria-label="البريد الإلكتروني" required>
+        <button type="submit">سجّل</button>
+      </form>
+      <div class="ok" id="ok">تم التسجيل. هنبعتلك رسالة واحدة قبل نزول المجموعة.</div>
+    </div>
+  </section>
+
+  <section id="stores">
+    <div class="wrap">
+      <div class="sec-top"><h2>الفروع</h2><span>القاهرة · الإسكندرية</span></div>
+      <div class="store">
+        <div class="st"><h3>المعادي</h3><p>٩ شارع ٢٣ يوليو، الدور الأول.<br>السبت — الخميس، ١١ ص — ٩ م</p></div>
+        <div class="st"><h3>الإسكندرية</h3><p>٤ شارع سعد زغلول، سموحة.<br>السبت — الخميس، ١٢ م — ٩ م</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><h4>رَف</h4><p style="margin:0">ملابس نسائية بسيطة، إنتاج محدود، وتصنيع مصري. صفحة عرض تصميم.</p></div>
+      <div><h4>المتجر</h4><a href="#shop">المجموعة</a><a href="#fabric">المقاسات</a><a href="#stores">الفروع</a></div>
+      <div><h4>المساعدة</h4><a href="#stores">الشحن</a><a href="#stores">الاسترجاع</a><a href="#news">تواصل</a></div>
+      <div><h4>متابعة</h4><a href="#top">إنستجرام</a><a href="#top">بينترست</a></div>
+    </div>
+    <div class="fnote">© ٢٠٢٦ رَف — كل الحقوق محفوظة. الأسعار والمقاسات للتوضيح.</div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('nf').addEventListener('submit',function(e){
+  e.preventDefault();
+  document.getElementById('ok').classList.add('show');
+  document.getElementById('nf').reset();
+});
+</script>
+</body>
+</html>
