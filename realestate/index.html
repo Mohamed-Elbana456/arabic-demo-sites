@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دار العقارية — شقق وأراضي في المنصورة والدلتا</title>
+<meta name="description" content="دار العقارية: وساطة عقارية في المنصورة. شقق للبيع والإيجار، أراضٍ، ومتابعة كاملة حتى التسجيل.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Cairo:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0D2233; --navy2:#133045; --gold:#B98A4B; --gold-soft:#D9B27C;
+  --fog:#F4F7F9; --white:#fff; --ink:#0D2233; --body:#45606F; --line:#DCE5EA;
+  --h:"Cairo",sans-serif; --b:"IBM Plex Sans Arabic",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--ink);font-family:var(--b);font-size:16.5px;line-height:1.8}
+h1,h2,h3{font-family:var(--h);font-weight:700;margin:0;line-height:1.3}
+p{margin:0 0 1em;color:var(--body)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+/* topbar */
+.topbar{background:var(--navy);color:#C9D6DE;font-size:.78rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:14px;padding:8px 20px;flex-wrap:wrap}
+.topbar b{color:var(--gold-soft);font-weight:600}
+/* header */
+header{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo .m{width:38px;height:38px;background:var(--navy);color:var(--gold-soft);display:grid;place-items:center;font-family:var(--h);font-size:1.1rem;border-radius:8px}
+.logo b{font-family:var(--h);font-size:1.15rem;display:block;line-height:1.2}
+.logo small{font-size:.62rem;color:var(--body);letter-spacing:.08em}
+.links{display:none;gap:24px;font-size:.9rem;color:var(--body)}
+.links a:hover{color:var(--gold)}
+.tel{background:var(--navy);color:#fff;padding:11px 18px;border-radius:8px;font-size:.85rem;font-weight:600}
+@media(min-width:920px){.links{display:flex}}
+/* hero */
+.hero{background:linear-gradient(180deg,var(--navy),var(--navy2));color:#fff;padding:44px 0 0;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;background:radial-gradient(ellipse at 50% 0,rgba(185,138,75,.28),transparent 65%)}
+.hero-in{position:relative;z-index:2;display:grid;gap:28px;padding-bottom:34px}
+.hero h1{font-size:clamp(2rem,7vw,3.5rem);font-weight:900;line-height:1.25}
+.hero h1 span{color:var(--gold-soft)}
+.hero p{color:#C4D2DB;max-width:40ch;margin-top:14px}
+/* search */
+.search{background:#fff;border-radius:14px;padding:14px;display:grid;gap:10px;margin-top:24px;box-shadow:0 18px 40px rgba(4,16,25,.25)}
+.search select,.search input{width:100%;font-family:var(--b);font-size:.92rem;padding:12px;border:1px solid var(--line);border-radius:8px;color:var(--ink);background:#fff}
+.search button{background:var(--gold);color:#251603;border:0;padding:13px;border-radius:8px;font-family:var(--b);font-weight:700;font-size:.95rem;cursor:pointer}
+@media(min-width:760px){.search{grid-template-columns:1.2fr 1fr 1fr auto;align-items:center}.search button{padding:13px 26px}}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.14);margin-top:26px;border-radius:10px;overflow:hidden}
+.stats div{background:rgba(255,255,255,.06);padding:14px 12px}
+.stats b{display:block;font-family:var(--h);font-size:1.4rem;color:var(--gold-soft);line-height:1}
+.stats span{font-size:.72rem;color:#B9C8D2}
+@media(min-width:900px){.hero-in{grid-template-columns:1.05fr .95fr;align-items:end;gap:50px}}
+/* listings */
+section{padding:62px 0}
+.sec-top{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;margin-bottom:26px;flex-wrap:wrap}
+.sec-top h2{font-size:clamp(1.7rem,5.2vw,2.4rem)}
+.sec-top p{margin:0;font-size:.88rem;max-width:36ch}
+.filters{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:22px}
+.filters::-webkit-scrollbar{display:none}
+.chip{border:1px solid var(--line);background:#fff;color:var(--body);padding:8px 16px;border-radius:999px;font-family:var(--b);font-size:.84rem;white-space:nowrap;cursor:pointer}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.cards{display:grid;gap:16px}
+@media(min-width:720px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1040px){.cards{grid-template-columns:repeat(3,1fr)}}
+.prop{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;transition:.2s}
+.prop:hover{box-shadow:0 14px 34px rgba(13,34,51,.1);transform:translateY(-2px)}
+.prop .ph{aspect-ratio:16/10;background:linear-gradient(150deg,#DCE7EC,#C6D6DE);display:grid;place-items:center;position:relative}
+.prop .ph svg{width:46%;opacity:.75}
+.prop .badge{position:absolute;top:10px;inset-inline-start:10px;background:var(--gold);color:#251603;font-size:.66rem;font-weight:700;padding:4px 10px;border-radius:6px}
+.prop .body{padding:16px 16px 18px}
+.prop h3{font-size:1.05rem;margin-bottom:4px}
+.prop .loc{font-size:.8rem;color:var(--body);margin-bottom:10px}
+.specs{display:flex;gap:12px;flex-wrap:wrap;font-size:.78rem;color:var(--body);border-top:1px solid var(--line);padding-top:10px;margin-bottom:10px}
+.specs span{display:flex;align-items:center;gap:4px}
+.price-row{display:flex;justify-content:space-between;align-items:baseline}
+.price-row .p{font-family:var(--h);font-weight:700;color:var(--navy);font-size:1.1rem}
+.price-row .n{font-size:.74rem;color:var(--body)}
+/* why */
+.why{background:var(--fog)}
+.why-grid{display:grid;gap:16px}
+@media(min-width:760px){.why-grid{grid-template-columns:repeat(4,1fr)}}
+.w{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
+.w b{display:block;font-family:var(--h);font-size:1rem;margin-bottom:6px}
+.w p{font-size:.84rem;margin:0}
+.w .num{font-family:var(--h);color:var(--gold);font-size:.8rem;letter-spacing:.16em;margin-bottom:10px}
+/* process */
+.proc{display:grid;gap:0}
+.step{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.step .n{width:44px;height:44px;border-radius:50%;background:var(--fog);border:1px solid var(--line);display:grid;place-items:center;font-family:var(--h);color:var(--gold);font-size:.95rem}
+.step h3{font-size:1rem;margin-bottom:3px}
+.step p{font-size:.86rem;margin:0}
+/* contact */
+.contact{background:var(--navy);color:#fff}
+.contact h2{color:#fff}
+.contact p{color:#C4D2DB}
+.c-grid{display:grid;gap:30px}
+form{background:#fff;border-radius:16px;padding:24px 20px}
+label{display:block;font-size:.78rem;font-weight:600;color:var(--body);margin-bottom:6px}
+input,select,textarea{width:100%;font-family:var(--b);font-size:.92rem;padding:12px;border:1px solid var(--line);border-radius:8px;color:var(--ink);background:#FBFDFE}
+input:focus,select:focus,textarea:focus{outline:2px solid rgba(185,138,75,.35);border-color:var(--gold)}
+.f2{display:grid;gap:12px;margin-bottom:12px}
+@media(min-width:540px){.f2{grid-template-columns:1fr 1fr}}
+button{width:100%;background:var(--navy);color:#fff;border:0;padding:14px;border-radius:8px;font-family:var(--b);font-weight:700;font-size:.95rem;cursor:pointer;margin-top:6px}
+.ok{display:none;margin-top:12px;background:#EAF3EC;color:#2F5E3C;padding:12px;border-radius:8px;font-size:.85rem}
+.ok.show{display:block}
+.agents{display:grid;gap:12px;margin-top:22px}
+.ag{display:flex;gap:12px;align-items:center;border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:14px}
+.ag .av{width:42px;height:42px;border-radius:50%;background:rgba(217,178,124,.24);display:grid;place-items:center;color:var(--gold-soft);font-family:var(--h)}
+.ag b{display:block;font-size:.92rem;color:#fff}
+.ag span{font-size:.76rem;color:#B9C8D2}
+@media(min-width:900px){.c-grid{grid-template-columns:1fr 1fr;gap:48px;align-items:start}}
+footer{background:#0A1B28;color:#93A6B2;padding:30px 0;font-size:.78rem}
+.foot{display:flex;flex-direction:column;gap:10px}
+@media(min-width:700px){.foot{flex-direction:row;justify-content:space-between;align-items:center}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>ترخيص وساطة عقارية رقم ١٢٤٧ — المنصورة</span><span>السبت — الخميس · ١٠ ص — ٧ م · <b>٠٥٠ ٢٢٠ ٠٠٠٠</b></span></div></div>
+<header>
+  <div class="wrap nav">
+    <div class="logo"><div class="m">دار</div><div><b>دار العقارية</b><small>REAL ESTATE · المنصورة</small></div></div>
+    <nav class="links"><a href="#listings">الوحدات</a><a href="#why">ليه دار</a><a href="#process">خطوات الشراء</a><a href="#contact">كلمنا</a></nav>
+    <a class="tel" href="#contact">اطلب معاينة</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding-bottom:0">
+    <div class="wrap hero-in">
+      <div>
+        <h1>شقة تبدأ فيها،<span>مش مجرد عنوان.</span></h1>
+        <p>بنشتغل في المنصورة والدلتا. كل وحدة بنعرضها بنزورها الأول، وبناخد مقاساتها وصورها الحقيقية، وبنقولك على أي ملاحظة قبل ما تشوفها.</p>
+        <div class="search">
+          <select aria-label="نوع الوحدة"><option>شقق للبيع</option><option>شقق للإيجار</option><option>أراضي</option><option>محلات وإداري</option></select>
+          <select aria-label="المنطقة"><option>كل المناطق</option><option>المشاية</option><option>طلخا</option><option>المنصورة الجديدة</option><option>ميت خميس</option></select>
+          <select aria-label="الميزانية"><option>أي سعر</option><option>لحد ١.٥ مليون</option><option>لحد ٣ مليون</option><option>أكتر من ٣ مليون</option></select>
+          <button type="button" onclick="document.getElementById('listings').scrollIntoView({behavior:'smooth'})">اعرض الوحدات</button>
+        </div>
+        <div class="stats">
+          <div><b>٤٨</b><span>وحدة متاحة الآن</span></div>
+          <div><b>١١</b><span>سنة في السوق</span></div>
+          <div><b>٢٦٠+</b><span>صفقة مكتملة</span></div>
+        </div>
+      </div>
+      <div style="position:relative;z-index:2">
+        <div style="background:linear-gradient(160deg,#1B3C52,#122B3C);border:1px solid rgba(217,178,124,.35);border-radius:16px;padding:22px">
+          <p style="color:var(--gold-soft);font-size:.78rem;letter-spacing:.14em;margin-bottom:10px">وحدة الأسبوع</p>
+          <h3 style="color:#fff;font-size:1.25rem">شقة ١٤٠ م — المشاية السفلية</h3>
+          <p style="color:#B9C8D2;font-size:.85rem;margin:8px 0 14px">٣ غرف، ٢ حمام، الدور الرابع، أسانسير، تشطيب سوبر لوكس. جاهزة للسكن.</p>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid rgba(255,255,255,.16);padding-top:12px">
+            <span style="font-family:var(--h);color:var(--gold-soft);font-size:1.2rem">٢٬٤٥٠٬٠٠٠ ج</span>
+            <span style="font-size:.76rem;color:#B9C8D2">قابل للتفاوض</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="listings">
+    <div class="wrap">
+      <div class="sec-top">
+        <div><h2>وحدات متاحة</h2><p style="margin-top:6px">الصور والمقاسات من زيارات فعلية. اضغط على أي وحدة تطلب معاينة.</p></div>
+        <span style="font-size:.8rem;color:var(--body)">آخر تحديث: اليوم</span>
+      </div>
+      <div class="filters">
+        <button class="chip on">الكل (٤٨)</button>
+        <button class="chip">شقق (٣١)</button>
+        <button class="chip">أراضي (٩)</button>
+        <button class="chip">إيجار (٦)</button>
+        <button class="chip">إداري (٢)</button>
+      </div>
+      <div class="cards">
+        <article class="prop"><div class="ph"><span class="badge">جديد</span><svg viewBox="0 0 100 100"><path d="M18 52l32-24 32 24v34H18z" fill="#7C99A8"/><rect x="40" y="62" width="20" height="24" fill="#F4F7F9"/></svg></div><div class="body"><h3>شقة ١٤٠ م — المشاية</h3><div class="loc">المشاية السفلية، المنصورة</div><div class="specs"><span>٣ غرف</span><span>٢ حمام</span><span>دور ٤</span></div><div class="price-row"><span class="p">٢٬٤٥٠٬٠٠٠ ج</span><span class="n">١٧٬٥٠٠ ج/م</span></div></div></article>
+        <article class="prop"><div class="ph"><svg viewBox="0 0 100 100"><path d="M16 56l34-26 34 26v32H16z" fill="#8AA6B4"/><rect x="34" y="64" width="14" height="22" fill="#F4F7F9"/><rect x="56" y="64" width="14" height="22" fill="#F4F7F9"/></svg></div><div class="body"><h3>شقة ١١٥ م — طلخا</h3><div class="loc">شارع البحر، طلخا</div><div class="specs"><span>٢ غرف</span><span>١ حمام</span><span>دور ٢</span></div><div class="price-row"><span class="p">١٬٦٥٠٬٠٠٠ ج</span><span class="n">١٤٬٣٠٠ ج/م</span></div></div></article>
+        <article class="prop"><div class="ph"><span class="badge">إيجار</span><svg viewBox="0 0 100 100"><path d="M20 54l30-22 30 22v34H20z" fill="#93AEBB"/><rect x="44" y="64" width="12" height="24" fill="#F4F7F9"/></svg></div><div class="body"><h3>شقة ١٨٠ م — الجامعة</h3><div class="loc">ميدان الجامعة، المنصورة</div><div class="specs"><span>٣ غرف</span><span>٢ حمام</span><span>مفروشة</span></div><div class="price-row"><span class="p">١٨٬٠٠٠ ج/شهر</span><span class="n">إيجار سنوي</span></div></div></article>
+        <article class="prop"><div class="ph"><svg viewBox="0 0 100 100"><rect x="18" y="60" width="64" height="26" fill="#A9B8A4"/><path d="M18 60l14-14h36l14 14" fill="#8EA089"/></svg></div><div class="body"><h3>أرض ٤٥٠ م — ميت خميس</h3><div class="loc">طريق ميت خميس، بعد الكوبري</div><div class="specs"><span>٤٥٠ م</span><span>ترخيص سكني</span><span>واجهة ١٨ م</span></div><div class="price-row"><span class="p">٣٬٦٠٠٬٠٠٠ ج</span><span class="n">٨٬٠٠٠ ج/م</span></div></div></article>
+        <article class="prop"><div class="ph"><span class="badge">جديد</span><svg viewBox="0 0 100 100"><path d="M22 50l28-20 28 20v36H22z" fill="#7C99A8"/><rect x="30" y="56" width="12" height="12" fill="#F4F7F9"/><rect x="58" y="56" width="12" height="12" fill="#F4F7F9"/></svg></div><div class="body"><h3>شقة ٢٠٥ م — المنصورة الجديدة</h3><div class="loc">الحي الأول، المنصورة الجديدة</div><div class="specs"><span>٤ غرف</span><span>٣ حمام</span><span>دور ١</span></div><div class="price-row"><span class="p">٤٬٣٠٠٬٠٠٠ ج</span><span class="n">٢١٬٠٠٠ ج/م</span></div></div></article>
+        <article class="prop"><div class="ph"><svg viewBox="0 0 100 100"><rect x="24" y="34" width="52" height="52" fill="#9DB2BE"/><rect x="34" y="46" width="32" height="10" fill="#F4F7F9"/><rect x="44" y="64" width="12" height="22" fill="#F4F7F9"/></svg></div><div class="body"><h3>محل ٦٥ م — وسط البلد</h3><div class="loc">شارع الجيش، وسط المنصورة</div><div class="specs"><span>٦٥ م</span><span>واجهة ٦ م</span><span>عداد كهرباء</span></div><div class="price-row"><span class="p">٢٥٬٠٠٠ ج/شهر</span><span class="n">إيجار تجاري</span></div></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="why" id="why">
+    <div class="wrap">
+      <div class="sec-top"><div><h2>ليه الناس بتشتغل مع دار</h2><p style="margin-top:6px">إحنا مش بنعرض أي حاجة. بنعرض اللي شفناه واتأكدنا منه.</p></div></div>
+      <div class="why-grid">
+        <div class="w"><div class="num">٠١</div><b>معاينة قبل العرض</b><p>كل وحدة بنزورها بنفسنا، وبناخد صور ومقاسات حقيقية. مفيش صور من المالك من غير زيارة.</p></div>
+        <div class="w"><div class="num">٠٢</div><b>ورق مُراجع</b><p>بنراجع ملكية الوحدة وتراخيصها مع محامي المكتب قبل أي تعاقد.</p></div>
+        <div class="w"><div class="num">٠٣</div><b>عمولة واضحة</b><p>٢.٥٪ من قيمة البيع، أو نصف شهر للإيجار. مكتوبة في العقد من الأول.</p></div>
+        <div class="w"><div class="num">٠٤</div><b>متابعة للتسجيل</b><p>بنمشي معاك لحد الشهر العقاري، مش لحد التوقيع بس.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-top"><div><h2>خطوات الشراء</h2><p style="margin-top:6px">من أول مكالمة لحد استلام المفتاح.</p></div></div>
+      <div class="proc">
+        <div class="step"><div class="n">١</div><div><h3>نتكلم ونفهم احتياجك</h3><p>الميزانية، المنطقة، عدد الغرف، والسكن فورًا ولا استثمار. المكالمة ١٠ دقايق.</p></div></div>
+        <div class="step"><div class="n">٢</div><div><h3>نختار ٣ وحدات للمعاينة</h3><p>بنسيبلك اختيارات محدودة ومفيدة بدل ما تلف على ٢٠ وحدة.</p></div></div>
+        <div class="step"><div class="n">٣</div><div><h3>مراجعة الورق</h3><p>عقد الملكية، الترخيص، والمخالفات. بنقولك على أي مشكلة قبل العربون.</p></div></div>
+        <div class="step"><div class="n">٤</div><div><h3>التعاقد والتسجيل</h3><p>بنحضر معاك عند المحامي والشهر العقاري لحد ما الورق يخلص باسمك.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap c-grid">
+      <div>
+        <h2 style="font-size:clamp(1.8rem,5.4vw,2.6rem)">اطلب معاينة</h2>
+        <p style="margin-top:12px;max-width:38ch">ابعتلنا اللي بتدور عليه، وهنرد عليك بمكالمة في نفس يوم العمل. لو محتاج تسأل عن وحدة معينة، اكتب رقمها أو عنوانها.</p>
+        <div class="agents">
+          <div class="ag"><div class="av">أ</div><div><b>أحمد الشناوي</b><span>شقق وبيع — المشاية والجامعة</span></div></div>
+          <div class="ag"><div class="av">م</div><div><b>منى عبد الرحمن</b><span>إيجار وإداري — وسط البلد</span></div></div>
+          <div class="ag"><div class="av">ط</div><div><b>طارق فهمي</b><span>أراضي — طلخا وميت خميس</span></div></div>
+        </div>
+      </div>
+      <form id="cf" novalidate>
+        <div class="f2">
+          <div><label for="n">الاسم</label><input id="n" type="text" placeholder="اسمك" required></div>
+          <div><label for="p">الموبايل</label><input id="p" type="tel" placeholder="01xxxxxxxxx" required></div>
+        </div>
+        <div class="f2">
+          <div><label for="t">نوع الطلب</label><select id="t"><option>شراء شقة</option><option>إيجار شقة</option><option>أرض</option><option>محل أو إداري</option></select></div>
+          <div><label for="b">الميزانية</label><select id="b"><option>لحد ١.٥ مليون</option><option>١.٥ — ٣ مليون</option><option>٣ — ٥ مليون</option><option>أكتر من ٥ مليون</option></select></div>
+        </div>
+        <div style="margin-bottom:12px"><label for="a">المنطقة المفضلة</label><input id="a" type="text" placeholder="مثال: المشاية أو طلخا"></div>
+        <div style="margin-bottom:12px"><label for="m">تفاصيل</label><textarea id="m" rows="3" placeholder="عدد الغرف، دور معين، أو وحدة شوفتها على الموقع"></textarea></div>
+        <button type="submit">ابعت الطلب</button>
+        <div class="ok" id="ok"></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap foot"><span>© ٢٠٢٦ دار العقارية — المنصورة. صفحة عرض تصميم.</span><span>الأسعار والوحدات للتوضيح فقط.</span></div></footer>
+
+<script>
+document.getElementById('cf').addEventListener('submit',function(e){
+  e.preventDefault();
+  var ok=document.getElementById('ok');ok.classList.add('show');
+  ok.textContent='تم استلام طلبك. أحد من فريق دار هيكلمك في نفس يوم العمل لتحديد معاينة.';
+});
+</script>
+</body>
+</html>
