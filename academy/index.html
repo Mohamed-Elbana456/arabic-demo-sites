@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أكاديمية نبراس — كورسات برمجة ولغات للمرحلة الثانوية</title>
+<meta name="description" content="أكاديمية نبراس: كورسات برمجة، رياضيات، ولغات لطلاب الثانوية. مجموعات صغيرة ومتابعة أسبوعية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;500;600;700;800&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --indigo:#3B2FA0; --indigo-deep:#2A2077; --yellow:#FFC53D; --lilac:#F1EEFB;
+  --mint:#D8F3E6; --ink:#231C4B; --body:#544C7A; --line:#E0DBF3;
+  --h:"Baloo Bhaijaan 2",sans-serif; --b:"Cairo",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#FBFAFF;color:var(--ink);font-family:var(--b);font-size:16.5px;line-height:1.8}
+h1,h2,h3{font-family:var(--h);font-weight:700;margin:0;line-height:1.25}
+p{margin:0 0 1em;color:var(--body)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+/* header */
+header{position:sticky;top:0;z-index:30;background:rgba(251,250,255,.95);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:9px}
+.logo .star{width:34px;height:34px;border-radius:12px;background:var(--yellow);display:grid;place-items:center;font-size:1rem}
+.logo b{font-family:var(--h);font-size:1.2rem;font-weight:800}
+.links{display:none;gap:22px;font-size:.9rem;color:var(--body)}
+.links a:hover{color:var(--indigo)}
+.join{background:var(--indigo);color:#fff;padding:10px 18px;border-radius:14px;font-size:.85rem;font-weight:700}
+@media(min-width:880px){.links{display:flex}}
+/* hero */
+.hero{padding:38px 0 30px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:var(--lilac);top:-90px;inset-inline-start:-80px;z-index:-1}
+.hero-in{display:grid;gap:30px}
+h1{font-size:clamp(2.1rem,8vw,3.7rem);line-height:1.2}
+h1 mark{background:linear-gradient(transparent 62%,var(--yellow) 62%);color:inherit;padding:0 2px}
+.hero p{max-width:36ch;margin-top:12px}
+.hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.btn{padding:13px 22px;border-radius:14px;font-weight:700;font-size:.9rem;display:inline-block}
+.btn-p{background:var(--indigo);color:#fff;box-shadow:0 8px 20px rgba(59,47,160,.22)}
+.btn-s{background:#fff;color:var(--indigo);border:1px solid var(--line)}
+.hero-facts{display:flex;gap:18px;flex-wrap:wrap;margin-top:26px;font-size:.8rem;color:var(--body)}
+.hero-facts b{color:var(--indigo);font-family:var(--h);font-size:1.05rem;display:block;line-height:1.2}
+.blobs{position:relative;aspect-ratio:1/1;display:grid;place-items:center}
+.blobs .b1,.blobs .b2{position:absolute;border-radius:46% 54% 60% 40%/50% 45% 55% 50%}
+.blobs .b1{width:82%;height:82%;background:var(--lilac)}
+.blobs .b2{width:52%;height:52%;background:var(--mint);bottom:6%;inset-inline-end:2%}
+.blobs svg{width:58%;position:relative;z-index:2}
+@media(min-width:880px){.hero{padding:60px 0 40px}.hero-in{grid-template-columns:1.05fr .95fr;align-items:center;gap:44px}}
+/* courses */
+section{padding:58px 0}
+.sec-top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:26px;flex-wrap:wrap}
+.sec-top h2{font-size:clamp(1.65rem,5.2vw,2.4rem)}
+.sec-top p{margin:0;font-size:.9rem;max-width:38ch}
+.courses{display:grid;gap:14px}
+@media(min-width:760px){.courses{grid-template-columns:repeat(2,1fr)}}
+.course{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.course .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.course .lvl{font-size:.7rem;font-weight:700;background:var(--lilac);color:var(--indigo);padding:4px 10px;border-radius:999px}
+.course h3{font-size:1.15rem}
+.course p{font-size:.86rem;margin:0}
+.course .meta{display:flex;gap:14px;flex-wrap:wrap;font-size:.76rem;color:var(--body);border-top:1px dashed var(--line);padding-top:10px;margin-top:auto}
+.course .meta b{color:var(--ink)}
+.course .foot{display:flex;justify-content:space-between;align-items:center;margin-top:6px}
+.course .price{font-family:var(--h);font-weight:800;color:var(--indigo);font-size:1.05rem}
+.course .go{font-size:.8rem;font-weight:700;color:var(--indigo);border-bottom:1.5px solid var(--yellow)}
+/* path */
+.path{background:var(--indigo);color:#fff;position:relative;overflow:hidden}
+.path:before{content:"";position:absolute;width:320px;height:320px;border-radius:50%;background:rgba(255,197,61,.13);top:-120px;inset-inline-end:-90px}
+.path h2{color:#fff}
+.path p{color:#C9C3EA}
+.levels{display:grid;gap:12px;position:relative}
+@media(min-width:760px){.levels{grid-template-columns:repeat(3,1fr)}}
+.lv{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:20px}
+.lv .k{font-family:var(--h);font-size:.75rem;letter-spacing:.16em;color:var(--yellow);margin-bottom:8px}
+.lv h3{font-size:1.05rem;color:#fff}
+.lv p{font-size:.83rem;margin:6px 0 0;color:#C9C3EA}
+/* teachers */
+.teachers{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:820px){.teachers{grid-template-columns:repeat(4,1fr)}}
+.t{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;text-align:center}
+.t .av{width:60px;height:60px;border-radius:50%;margin:0 auto 10px;display:grid;place-items:center;background:var(--lilac);font-family:var(--h);color:var(--indigo);font-size:1.1rem;font-weight:800}
+.t h3{font-size:.95rem}
+.t p{font-size:.76rem;margin:3px 0 0}
+/* faq + form */
+.enroll{background:var(--lilac)}
+.enroll-grid{display:grid;gap:28px}
+form{background:#fff;border-radius:22px;padding:24px 20px;border:1px solid var(--line);box-shadow:0 14px 34px rgba(35,28,75,.07)}
+.f2{display:grid;gap:12px;margin-bottom:12px}
+@media(min-width:540px){.f2{grid-template-columns:1fr 1fr}}
+label{display:block;font-size:.78rem;font-weight:700;color:var(--body);margin-bottom:5px}
+input,select,textarea{width:100%;font-family:var(--b);font-size:.92rem;padding:12px 13px;border:1px solid var(--line);border-radius:12px;color:var(--ink);background:#FBFAFF}
+input:focus,select:focus,textarea:focus{outline:2px solid rgba(59,47,160,.22);border-color:var(--indigo)}
+button{width:100%;background:var(--indigo);color:#fff;border:0;padding:14px;border-radius:12px;font-family:var(--b);font-weight:700;font-size:.95rem;cursor:pointer;margin-top:6px}
+.ok{display:none;margin-top:12px;background:var(--mint);color:#1F6B4E;padding:12px;border-radius:12px;font-size:.85rem}
+.ok.show{display:block}
+.qa{display:grid;gap:10px}
+.q{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.q summary{padding:15px 16px;cursor:pointer;font-weight:700;font-size:.9rem;list-style:none;display:flex;justify-content:space-between;gap:10px}
+.q summary::-webkit-details-marker{display:none}
+.q summary:after{content:"+";color:var(--indigo)}
+.q[open] summary:after{content:"–"}
+.q p{padding:0 16px 15px;margin:0;font-size:.85rem}
+@media(min-width:880px){.enroll-grid{grid-template-columns:1.05fr .95fr;gap:40px;align-items:start}}
+footer{background:var(--indigo-deep);color:#BDB6DE;padding:30px 0;font-size:.8rem}
+.foot{display:flex;flex-direction:column;gap:10px}
+@media(min-width:700px){.foot{flex-direction:row;justify-content:space-between;align-items:center}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="logo"><span class="star">✦</span><b>نبراس</b></div>
+    <nav class="links"><a href="#courses">الكورسات</a><a href="#path">المسار</a><a href="#teachers">المدرسين</a><a href="#faq">أسئلة</a></nav>
+    <a class="join" href="#enroll">سجّل الآن</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <h1>طلاب ثانوي <mark>بيفهموا</mark>، مش بيحفظوا.</h1>
+        <p>مجموعات من ٨ طلاب كتير، مدرس بيعرف اسم كل واحد، وواجب بيتصحح كل أسبوع. برمجة، رياضيات، وإنجليزي.</p>
+        <div class="hero-cta"><a class="btn btn-p" href="#courses">شوف الكورسات</a><a class="btn btn-s" href="#enroll">احجز حصة تجريبية</a></div>
+        <div class="hero-facts">
+          <div><b>٨</b>طلاب كحد أقصى</div>
+          <div><b>٣</b>مواد أساسية</div>
+          <div><b>١٢</b>أسبوع للمستوى</div>
+        </div>
+      </div>
+      <div class="blobs" aria-hidden="true">
+        <div class="b1"></div><div class="b2"></div>
+        <svg viewBox="0 0 200 200" fill="none">
+          <rect x="46" y="52" width="108" height="76" rx="10" fill="#3B2FA0"/>
+          <rect x="58" y="66" width="60" height="6" rx="3" fill="#FFC53D"/>
+          <rect x="58" y="80" width="84" height="6" rx="3" fill="#fff" opacity=".55"/>
+          <rect x="58" y="94" width="46" height="6" rx="3" fill="#fff" opacity=".35"/>
+          <path d="M70 140h60l-8 14H78z" fill="#2A2077"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses">
+    <div class="wrap">
+      <div class="sec-top">
+        <div><h2>الكورسات</h2><p style="margin-top:6px">كل كورس ١٢ أسبوع، حصة واحدة في الأسبوع + متابعة أونلاين.</p></div>
+        <span style="font-size:.8rem;color:var(--body)">المجموعات تبدأ أول كل شهر</span>
+      </div>
+      <div class="courses">
+        <article class="course">
+          <div class="top"><h3>أساسيات البرمجة بـ Python</h3><span class="lvl">مبتدئ</span></div>
+          <p>من أول سطر كود لحد مشروع صغير في الآخر. المتغيرات، الشروط، اللوب، والدوال — بتطبيق عملي كل حصة.</p>
+          <div class="meta"><span><b>١٢</b> أسبوع</span><span><b>٢</b> ساعة/حصة</span><span>السبت ٤ م</span></div>
+          <div class="foot"><span class="price">١٬٢٠٠ ج / شهر</span><a class="go" href="#enroll">احجز</a></div>
+        </article>
+        <article class="course">
+          <div class="top"><h3>رياضيات — الصف الثاني الثانوي</h3><span class="lvl">متابعة منهج</span></div>
+          <p>شرح المنهج بالكامل مع حل مسائل من امتحانات السنين السابقة، وواجب أسبوعي بيتصحح فرديًا.</p>
+          <div class="meta"><span><b>١٢</b> أسبوع</span><span><b>٢</b> ساعة/حصة</span><span>الجمعة ١٠ ص</span></div>
+          <div class="foot"><span class="price">٩٠٠ ج / شهر</span><a class="go" href="#enroll">احجز</a></div>
+        </article>
+        <article class="course">
+          <div class="top"><h3>إنجليزي — محادثة وكتابة</h3><span class="lvl">متوسط</span></div>
+          <p>الحصة كلها إنجليزي، من أول دقيقة. تركيز على المحادثة والكتابة الأكاديمية اللي بيحتاجها الطالب بعد الثانوية.</p>
+          <div class="meta"><span><b>١٢</b> أسبوع</span><span><b>٩٠</b> دقيقة/حصة</span><span>الثلاثاء ٦ م</span></div>
+          <div class="foot"><span class="price">٨٥٠ ج / شهر</span><a class="go" href="#enroll">احجز</a></div>
+        </article>
+        <article class="course">
+          <div class="top"><h3>تطوير مواقع — HTML و CSS</h3><span class="lvl">مستوى تاني</span></div>
+          <p>بعد أساسيات البرمجة: تبني صفحة كاملة بنفسك، وتنشرها على الإنترنت في آخر أسبوع. مطلوب Python أو خبرة سابقة.</p>
+          <div class="meta"><span><b>١٢</b> أسبوع</span><span><b>٢</b> ساعة/حصة</span><span>الأحد ٥ م</span></div>
+          <div class="foot"><span class="price">١٬٤٠٠ ج / شهر</span><a class="go" href="#enroll">احجز</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="path" id="path">
+    <div class="wrap">
+      <div class="sec-top"><div><h2 style="color:#fff">المسار</h2><p style="margin-top:6px">الطالب بيمشي في تلات مراحل، وكل مرحلة ليها مخرج واضح.</p></div></div>
+      <div class="levels">
+        <div class="lv"><div class="k">المرحلة ١</div><h3>الأساس</h3><p>١٢ أسبوع. بيفهم المنطق ورا الكود، ويقدر يكتب برنامج صغير لوحده من غير مساعدة.</p></div>
+        <div class="lv"><div class="k">المرحلة ٢</div><h3>التطبيق</h3><p>١٢ أسبوع. مشروع كامل في الآخر، وعرض قدام المجموعة. هنا بيتأكد إنه فهم مش حفظ.</p></div>
+        <div class="lv"><div class="k">المرحلة ٣</div><h3>التخصص</h3><p>١٢ أسبوع. مسار ويب أو بيانات، بمشروع تخرج وشهادة من الأكاديمية.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="teachers">
+    <div class="wrap">
+      <div class="sec-top"><div><h2>المدرسين</h2><p style="margin-top:6px">كل مدرس بيشتغل مع مجموعتين كتير، عشان يعرف كل طالب.</p></div></div>
+      <div class="teachers">
+        <div class="t"><div class="av">ه</div><h3>هند الشاذلي</h3><p>رياضيات · ٩ سنين تدريس</p></div>
+        <div class="t"><div class="av">ي</div><h3>يوسف عبد اللطيف</h3><p>برمجة · مهندس برمجيات</p></div>
+        <div class="t"><div class="av">ن</div><h3>نوران فتحي</h3><p>إنجليزي · معتمدة TESOL</p></div>
+        <div class="t"><div class="av">م</div><h3>مصطفى جابر</h3><p>تطوير ويب · ٦ سنين</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="enroll" id="enroll">
+    <div class="wrap enroll-grid">
+      <div>
+        <h2 style="font-size:clamp(1.7rem,5.2vw,2.4rem)">احجز حصة تجريبية</h2>
+        <p style="margin-top:10px;max-width:38ch">الحصة التجريبية مجانية، وبتقعد فيها مع المجموعة الحقيقية. لو حسيت إنها مش مناسبة، مفيش أي التزام.</p>
+        <div class="qa" style="margin-top:22px">
+          <details class="q" open><summary>المجموعة كام طالب؟</summary><p>٨ طلاب كحد أقصى، و٦ في كورسات البرمجة عشان كل واحد ياخد وقت على الجهاز.</p></details>
+          <details class="q"><summary>في متابعة بين الحصص؟</summary><p>أيوه، جروب واتساب للمجموعة، وواجب أسبوعي بيتصحح فرديًا مع ملاحظات مكتوبة.</p></details>
+          <details class="q"><summary>لو غبت حصة؟</summary><p>بتتسجل الحصة، وتقدر تاخدها أونلاين في نفس الأسبوع مع مدرس المجموعة.</p></details>
+          <details class="q"><summary>في خصم للأخوات؟</summary><p>١٠٪ للطالب التاني من نفس الأسرة، على أي كورس.</p></details>
+        </div>
+      </div>
+      <form id="ef" novalidate>
+        <div class="f2">
+          <div><label for="n">اسم الطالب</label><input id="n" type="text" placeholder="الاسم" required></div>
+          <div><label for="p">موبايل ولي الأمر</label><input id="p" type="tel" placeholder="01xxxxxxxxx" required></div>
+        </div>
+        <div class="f2">
+          <div><label for="c">الكورس</label><select id="c"><option>أساسيات Python</option><option>رياضيات — تانية ثانوي</option><option>إنجليزي — محادثة</option><option>تطوير مواقع</option></select></div>
+          <div><label for="g">الصف الدراسي</label><select id="g"><option>أولى ثانوي</option><option>تانية ثانوي</option><option>تالتة ثانوي</option><option>إعدادي</option></select></div>
+        </div>
+        <div style="margin-bottom:12px"><label for="x">خبرة سابقة في البرمجة؟</label><select id="x"><option>مفيش خالص</option><option>جربت فيديوهات بس</option><option>درست كورس قبل كده</option></select></div>
+        <div style="margin-bottom:12px"><label for="m">حاجة تحب تقولها؟</label><textarea id="m" rows="2" placeholder="مثال: عايز أحسن مستواه في الرياضيات"></textarea></div>
+        <button type="submit">احجز الحصة التجريبية</button>
+        <div class="ok" id="ok"></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap foot"><span>© ٢٠٢٦ أكاديمية نبراس — المنصورة. صفحة عرض تصميم.</span><span>الأسعار والمواعيد للتوضيح فقط.</span></div></footer>
+
+<script>
+document.getElementById('ef').addEventListener('submit',function(e){
+  e.preventDefault();
+  var ok=document.getElementById('ok');ok.classList.add('show');
+  ok.textContent='تم استلام الطلب. هنتواصل مع ولي الأمر لتأكيد ميعاد الحصة التجريبية.';
+});
+</script>
+</body>
+</html>
